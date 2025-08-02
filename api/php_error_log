@@ -1,0 +1,30 @@
+[22-Jul-2025 04:22:28 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`ecommerce`.`variants`, CONSTRAINT `variants_ibfk_1` FOREIGN KEY (`id_product_variant`) REFERENCES `products` (`id_product`)) in C:\xampp\htdocs\ecommerce\api\models\delete.model.php:37
+Stack trace:
+#0 C:\xampp\htdocs\ecommerce\api\models\delete.model.php(37): PDOStatement->execute()
+#1 C:\xampp\htdocs\ecommerce\api\controllers\delete.controller.php(13): DeleteModel::deleteData('products', '37', 'id_product')
+#2 C:\xampp\htdocs\ecommerce\api\routes\services\delete.php(45): DeleteController::deleteData('products', '37', 'id_product')
+#3 C:\xampp\htdocs\ecommerce\api\routes\routes.php(103): include('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\ecommerce\api\controllers\routes.controller.php(13): include('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\ecommerce\api\index.php(27): RoutesController->index()
+#6 {main}
+  thrown in C:\xampp\htdocs\ecommerce\api\models\delete.model.php on line 37
+[22-Jul-2025 04:22:37 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`ecommerce`.`variants`, CONSTRAINT `variants_ibfk_1` FOREIGN KEY (`id_product_variant`) REFERENCES `products` (`id_product`)) in C:\xampp\htdocs\ecommerce\api\models\delete.model.php:37
+Stack trace:
+#0 C:\xampp\htdocs\ecommerce\api\models\delete.model.php(37): PDOStatement->execute()
+#1 C:\xampp\htdocs\ecommerce\api\controllers\delete.controller.php(13): DeleteModel::deleteData('products', '38', 'id_product')
+#2 C:\xampp\htdocs\ecommerce\api\routes\services\delete.php(45): DeleteController::deleteData('products', '38', 'id_product')
+#3 C:\xampp\htdocs\ecommerce\api\routes\routes.php(103): include('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\ecommerce\api\controllers\routes.controller.php(13): include('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\ecommerce\api\index.php(27): RoutesController->index()
+#6 {main}
+  thrown in C:\xampp\htdocs\ecommerce\api\models\delete.model.php on line 37
+[22-Jul-2025 04:22:42 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`ecommerce`.`variants`, CONSTRAINT `variants_ibfk_1` FOREIGN KEY (`id_product_variant`) REFERENCES `products` (`id_product`)) in C:\xampp\htdocs\ecommerce\api\models\delete.model.php:37
+Stack trace:
+#0 C:\xampp\htdocs\ecommerce\api\models\delete.model.php(37): PDOStatement->execute()
+#1 C:\xampp\htdocs\ecommerce\api\controllers\delete.controller.php(13): DeleteModel::deleteData('products', '38', 'id_product')
+#2 C:\xampp\htdocs\ecommerce\api\routes\services\delete.php(45): DeleteController::deleteData('products', '38', 'id_product')
+#3 C:\xampp\htdocs\ecommerce\api\routes\routes.php(103): include('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\ecommerce\api\controllers\routes.controller.php(13): include('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\ecommerce\api\index.php(27): RoutesController->index()
+#6 {main}
+  thrown in C:\xampp\htdocs\ecommerce\api\models\delete.model.php on line 37
